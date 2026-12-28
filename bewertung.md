@@ -8,6 +8,8 @@ Verglichen werden nur Coding-Agenten: Das Modell schreibt Dateien, führt Befehl
 
 Jeder Agent hat einen Browser, in dem er sein Level öffnen, bedienen und auf Bildschirmfotos ansehen kann. Vor dem Lauf wird geprüft, dass das funktioniert. Der Browser dient nur zum Testen, nicht zur Internetsuche.
 
+Alle Läufe finden auf demselben Laptop mit eigener Grafikkarte statt, nacheinander und in einem leeren Profil des Programms: keine persönlichen Regeln, Skills, Erinnerungen oder Zusatzwerkzeuge außer dem Browser.
+
 ## Ablauf
 
 1. Neuer Chat in einem leeren Ordner, ohne Internetsuche und ohne Zugriff auf dieses Repo, frühere Ergebnisse, Erinnerungen oder Skills
