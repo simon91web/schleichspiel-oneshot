@@ -6,6 +6,8 @@ Das Modell bekommt nur den Prompt, nicht diese Datei.
 
 Verglichen werden nur Coding-Agenten: Das Modell schreibt Dateien, führt Befehle aus und testet sein Ergebnis selbst, bis es fertig ist. Reine Chatfenster nehmen nicht teil. Gewertet wird immer das Paar aus Modell und Programm.
 
+Jeder Agent hat einen Browser, in dem er sein Level öffnen, bedienen und auf Bildschirmfotos ansehen kann. Vor dem Lauf wird geprüft, dass das funktioniert. Der Browser dient nur zum Testen, nicht zur Internetsuche.
+
 ## Ablauf
 
 1. Neuer Chat in einem leeren Ordner, ohne Internetsuche und ohne Zugriff auf dieses Repo, frühere Ergebnisse, Erinnerungen oder Skills
@@ -13,7 +15,7 @@ Verglichen werden nur Coding-Agenten: Das Modell schreibt Dateien, führt Befehl
 3. Ergebnis unverändert ablegen unter `ergebnisse/<JJJJ-MM-TT>-<modell>/index.html`
 4. Simon spielt es mindestens zweimal und bewertet
 
-Dazu festhalten: genaues Modell, Programm mit Version, Denkstufe, verfügbare Werkzeuge (auch ob ein Browser dabei war), Dauer und Verbrauch.
+Dazu festhalten: genaues Modell, Programm mit Version, Denkstufe, verfügbare Werkzeuge (auch welcher Browser), Dauer und Verbrauch.
 
 ## Bewertung (je 0 bis 5 Punkte, Simon)
 
