@@ -11,9 +11,10 @@ Jeder Agent hat einen Browser, in dem er sein Level öffnen, bedienen und auf Bi
 ## Ablauf
 
 1. Neuer Chat in einem leeren Ordner, ohne Internetsuche und ohne Zugriff auf dieses Repo, frühere Ergebnisse, Erinnerungen oder Skills
-2. Nur der Text unter der Linie in `prompt.md`, ein Versuch, keine Hilfe und keine Nachbesserung
-3. Ergebnis unverändert ablegen unter `ergebnisse/<JJJJ-MM-TT>-<modell>/index.html`
-4. Simon spielt es mindestens zweimal und bewertet
+2. Nur der Text unter der Linie in `prompt.md`, keine Hilfe und keine Nachbesserung. Jedes Paar bekommt genau drei Läufe, jeden in einem neuen Chat
+3. Alle drei Ergebnisse unverändert ablegen unter `ergebnisse/<JJJJ-MM-TT>-<modell>-<lauf>/index.html`, auch misslungene
+4. Simon spielt jedes mindestens zweimal und bewertet es, möglichst ohne zu wissen, von welchem Modell es ist
+5. Es zählt der mittlere Lauf. Beste und schlechteste Punktzahl stehen daneben
 
 Dazu festhalten: genaues Modell, Programm mit Version, Denkstufe, verfügbare Werkzeuge (auch welcher Browser), Dauer und Verbrauch.
 
@@ -29,5 +30,7 @@ Dazu festhalten: genaues Modell, Programm mit Version, Denkstufe, verfügbare We
 | Spannung | Macht es Spaß, will ich es noch einmal spielen? |
 | Aussehen und Ton | Stimmung, Lesbarkeit, Klang |
 | Auftrag | Wie viele der geforderten Punkte sind wirklich drin? |
+
+0 heißt: fehlt oder unbrauchbar. 3 heißt: funktioniert gut, für ein kleines Hobbyspiel in Ordnung. 5 heißt: so gut wie in einem gekauften Spiel.
 
 Höchstens 40 Punkte, dazu zwei Sätze: Was war das Beste, was hat gestört?
